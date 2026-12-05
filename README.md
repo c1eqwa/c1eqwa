@@ -1,16 +1,39 @@
-## Hi there 👋
+### hey — I'm Shekib
 
-<!--
-**c1eqwa/c1eqwa** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Self-taught fullstack developer from **Regensburg**, working remote worldwide.  
+I started coding at 15. Today I ship products and client systems under **CavageService** and **Lyno**.
 
-Here are some ideas to get you started:
+> Every system has a story. I'm interested in the parts it tries to hide.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### currently
+
+- **[Lyno](https://lyno.dev)** — personalized bio pages with Discord login, design dashboard & presence
+- **[CavageService](https://cavageservice.de)** — modern web solutions & custom systems
+- Portfolio / product work in **Vue** & **Laravel**
+
+### stack
+
+`TypeScript` `Vue` `Laravel` `Node.js` `Docker` `Tauri` `Lua` `PHP`
+
+### background
+
+| when | what |
+| --- | --- |
+| 2026 — now | Lyno · CavageService — products & client shipping |
+| 2022 — 2023 | FasoCity — FiveM RP server, 100–200 daily players |
+| 2020 — 2022 | FiveM / Lua — scripts, live iteration |
+| since 15 | Self-taught — building ever since |
+
+### links
+
+- Portfolio → [entezari.de](https://entezari.de)
+- Mail → [hello@entezari.de](mailto:hello@entezari.de)
+- LinkedIn → [m-shekib-entezari](https://www.linkedin.com/in/m-shekib-entezari/)
+- GitLab → [git.cavageservice.com](https://git.cavageservice.com/shekib.e/)
+- Discord → [c1eqwa](https://discord.com/users/1088456302331711499)
+
+---
+
+Building software that stays **stable**, **performant**, and maintainable after launch.
